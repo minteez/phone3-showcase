@@ -2,7 +2,7 @@
 
 An interactive, single-page virtual showroom for the **Nothing Phone (3)**. Explore the design, play with a simulated Glyph Matrix, browse the camera system and specs, and read how the phone came to be.
 
-**Live site:** `https://YOUR-GITHUB-USERNAME.github.io/phone3-showcase/`
+**Live site:** `https://minteez.github.io/phone3-showcase/`
 
 > **This is an independent, unofficial fan project.** It is not affiliated with, endorsed by, or sponsored by Nothing Technology Limited. Nothing, Phone (3), Glyph and related names, logos and trademarks belong to their respective owners.
 
